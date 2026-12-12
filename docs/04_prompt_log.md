@@ -203,9 +203,11 @@ model card : reports/model_card.json
 - 仓库提交记录可核对每轮产物的时间顺序：
 
 ```text
-feat: add numpy MLP with hand-written backprop and gradient-check tests
-docs: record data layout evidence and assignment correction
-test: add 89 unittest cases and one-command test report
+b74cf75 docs: record assignment and data layout evidence
+8f25b6f feat: implement numpy regression pipeline and generate submission
+a826d91 test: add 89 tests, design notes and reproduction guide
 ```
 
-- 如课程要求「网页对话链接」，可把本文件在 GitHub 上的地址作为对话链接提交（本地会话地址无法外网访问，这一点在 README 中也已注明）。
+- 如课程要求「网页对话链接」，可直接用本文件在 GitHub 上的地址：
+  <https://github.com/fyh20070930/covid-regression/blob/main/docs/04_prompt_log.md>
+  （本地会话地址 `127.0.0.1:65294` 无法外网访问，这一点在 README 中也已注明）。

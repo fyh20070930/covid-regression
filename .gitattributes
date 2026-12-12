@@ -1,0 +1,8 @@
+# 数据文件按原始字节存储，禁止换行符转换，保证 SHA256 与 docs 中记录的一致
+*.csv -text
+*.pdf -text
+
+# 代码统一使用 LF
+*.py text eol=lf
+*.md text eol=lf
+*.yml text eol=lf

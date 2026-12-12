@@ -67,7 +67,8 @@ covid-regression/
 │   ├── 03_design.md          # 方案设计、实验表格、风险
 │   ├── 04_prompt_log.md      # 与 Coding Agent 的交互记录（提示词 + AI 输出）
 │   ├── 05_test_report.md     # 自动生成的测试报告
-│   └── 06_reproduce.md       # 复现步骤
+│   ├── 06_reproduce.md       # 复现步骤
+│   └── submission_handout.pdf # 提交说明（DOCX/PDF 两份，可直接上传）
 ├── reports/model_card.json   # 最终模型配置与 CV 指标
 ├── scripts/                  # probe / experiments / tune_mlp
 ├── src/covid/                # data, features, model, nn, metrics, evaluate, cli

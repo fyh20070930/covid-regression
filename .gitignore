@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# 训练过程产物（可重新生成，但 submission.csv 与 model_card.json 需要提交，故不在此忽略）
+*.log

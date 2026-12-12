@@ -203,9 +203,10 @@ model card : reports/model_card.json
 - 仓库提交记录可核对每轮产物的时间顺序：
 
 ```text
-b74cf75 docs: record assignment and data layout evidence
-8f25b6f feat: implement numpy regression pipeline and generate submission
-a826d91 test: add 89 tests, design notes and reproduction guide
+docs: record assignment and data layout evidence
+feat: implement numpy regression pipeline and generate submission
+test: add 89 tests, design notes and reproduction guide
+chore: store data verbatim and add repository links
 ```
 
 - 如课程要求「网页对话链接」，可直接用本文件在 GitHub 上的地址：

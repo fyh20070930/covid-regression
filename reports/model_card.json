@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-12-12T15:15:55+08:00",
+  "target_column": "tested_positive.4",
+  "model": "mlp",
+  "alpha_l2": 0.001,
+  "top_k": null,
+  "n_features_used": 116,
+  "n_train": 2699,
+  "n_test": 1078,
+  "cv_k": 5,
+  "cv_seed": 0,
+  "cv_mean_rmse": 1.024907,
+  "cv_std_rmse": 0.036394,
+  "cv_fold_rmse": [
+    1.077197,
+    1.025076,
+    1.051827,
+    0.982654,
+    0.98778
+  ],
+  "train_fit_rmse": 0.663323,
+  "prediction_min": 3.734132,
+  "prediction_max": 42.249311,
+  "selected_features": null
+}

@@ -1,6 +1,7 @@
 # 李宏毅 ML2022 HW1 复现：COVID-19 阳性率回归
 
 > 仓库：<https://github.com/fyh20070930/covid-regression>
+> **提交入口（必交材料一览）：[SUBMISSION.md](SUBMISSION.md)**
 
 > 课程：李宏毅 Machine Learning 2022 Spring（[B 站合集](https://www.bilibili.com/video/BV1J94y1f7u5/)）
 > 作业：HW1 Regression · [作业说明](https://speech.ee.ntu.edu.tw/~hylee/ml/ml2022-course-data/HW01.pdf) · [Kaggle](https://www.kaggle.com/competitions/ml2022spring-hw1)
